@@ -1,7 +1,7 @@
 {
   "name": "@kuib-ai/event-log-sqlite",
   "version": "0.0.1",
-  "description": "kuib event log — bun:sqlite adapter (Bun-quarantined)",
+  "description": "kuib event log \u2014 bun:sqlite adapter (Bun-quarantined)",
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
@@ -11,9 +11,12 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "bun test"
+    "test": "bun test",
+    "lint": "eslint .",
+    "format": "prettier --write ."
   },
   "dependencies": {
+    "@kuib-ai/env": "workspace:*",
     "@kuib-ai/protocol": "workspace:*"
   },
   "devDependencies": {
