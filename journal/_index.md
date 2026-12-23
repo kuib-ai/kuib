@@ -58,6 +58,7 @@ Contract: [[SPEC]]. Roadmap = intent, domains = built truth, features = in fligh
 - [[roadmap/wireframes/payload-preview]] — exploring
 - [[roadmap/wireframes/session-layout]] — exploring
 - [[roadmap/wireframes/session]] — exploring
+- [[roadmap/wireframes/workspace]] — exploring
 
 ## Archive
 
